@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+header {
+    background-color: #ffffff;
+    padding: 32px 24px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+header h2 {
+    font-size: 1.1rem;
+    font-weight: normal;
+    color: #555;
+    margin-top: 8px;
+}
+nav {
+    font-size: 1.1rem;
+    font-weight: normal;
+    color: #222;
+    text-align: right; 
+}
+
+nav a {
+    margin-left: 16px;
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    margin-bottom: 48px;
+}
+
+section h2 {
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+}
+
+section h3 {
+    font-size: 1.1rem;
+    margin-top: 16px;
+}
+
+#home h1 { 
+    font-size: 2.5rem; 
+    text-align: center;
+}
+
+#home h2 { 
+    font-size: 1.3rem;
+    text-align: center; 
+}
+
+p {
+    margin-top: 8px;
+}
+
+ul {
+    list-style: none;
+    margin-top: 16px;
+}
+
+ul li {
+    background-color: #ffffff;
+    padding: 10px 14px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+article {
+    background-color: #ffffff;
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-top: 16px;
+}
+
+footer {
+    text-align: center;
+    padding: 16px;
+    background-color: #ffffff;
+    border-top: 1px solid #ddd;
+}
+
+@media (max-width: 600px) {
+
+    /* Ajuste geral */
+    body {
+        font-size: 16px;
+    }
+
+    main {
+        padding: 16px;
+    }
+
+    /* Navegação */
+    nav {
+        text-align: center;
+        margin-bottom: 16px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px 6px;
+        font-size: 1rem;
+    }
+
+    /* Home */
+    #home {
+        font-size: 1.5rem;
+    }
+
+    #home h1 {
+        font-size: 2rem;
+    }
+
+    #home h2 {
+        font-size: 1.1rem;
+    }
+
+    /* Seções */
+    section {
+        margin-bottom: 32px;
+    }
+
+    section h2 {
+        font-size: 1.4rem;
+    }
+
+    section h3 {
+        font-size: 1rem;
+    }
+
+    /* Lista de tecnologias */
+    ul li {
+        font-size: 0.95rem;
+        padding: 10px;
+    }
+
+    /* Contato */
+    #contato a {
+        display: inline-block;
+        margin-bottom: 12px;
+        word-break: break-word;
+    }
+
+    /* Footer */
+    footer {
+        font-size: 0.9rem;
+        padding: 12px;
+    }
+}
